@@ -1,0 +1,33 @@
+{
+  "upload_type": "software",
+  "title": "HydrogenAdsorption.jl: one-dimensional heat-transfer model of hydrogen charge-discharge cycles in adsorbent-filled tanks",
+  "version": "1.1.0",
+  "description": "Julia implementation of the one-dimensional radial heat-transfer model (DAE formulation) of hydrogen charge, storage and discharge in cylindrical tanks filled with activated carbon, used in the article 'A realistic one-dimensional heat transfer model of hydrogen charge-discharge cycles in storage tanks with porous adsorbents' (Journal of Energy Storage). Version 1.1 adds the compression work to the energy balance, an algebraic ideal-gas closure, the physical bed radius, full-state stage restarts, grid and sensitivity studies and the figure pipeline; see CHANGES_R2.md.",
+  "creators": [
+    {
+      "name": "Conradie, Kieran",
+      "affiliation": "Department of Chemical and Bioprocess Engineering, Pontificia Universidad Católica de Chile, Santiago, Chile"
+    },
+    {
+      "name": "Huerta, Felipe",
+      "affiliation": "Department of Chemical and Bioprocess Engineering, Pontificia Universidad Católica de Chile, Santiago, Chile; UC Energy Center, Pontificia Universidad Católica de Chile, Santiago, Chile"
+    }
+  ],
+  "license": "AGPL-3.0",
+  "access_right": "open",
+  "keywords": [
+    "hydrogen storage",
+    "adsorption",
+    "activated carbon",
+    "heat transfer",
+    "differential-algebraic equations",
+    "Julia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Kieraan/HydrogenAdsorption.jl/tree/v1.1.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
